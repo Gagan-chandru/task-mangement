@@ -1,0 +1,65 @@
+.create-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#f5f7fb;
+}
+
+.create-card{
+width:420px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.create-card h1{
+text-align:center;
+color:#4f73ff;
+margin-bottom:15px;
+}
+
+.create-card input,
+.create-card select{
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:14px;
+outline:none;
+}
+
+.create-card input:focus,
+.create-card select:focus{
+border-color:#4f73ff;
+}
+
+.status-box{
+font-size:15px;
+font-size: 1.2rem;
+font-weight: 600;
+}
+
+.status-box span{
+margin-left:8px;
+font-size: 1.1rem;
+color:green;
+font-weight:500;
+}
+
+.create-card button{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#1e88ff;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.create-card button:hover{
+opacity:.9;
+}

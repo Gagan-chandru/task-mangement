@@ -1,0 +1,76 @@
+.users-container{
+   width: 90%;
+   margin: 2.5rem auto;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.users-title{
+   margin-bottom: 1.5rem;
+   color: #333;
+   font-size: 2.4rem;
+   text-align: center;
+}
+
+.users-table{
+   width: 100%;
+   border-collapse: collapse;
+   background-color: #fff;
+   border-radius: 0.5rem;
+   overflow: hidden;
+   box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.users-table th{
+   background-color: #f2f2f2;
+   padding: 0.9rem 1rem;
+   border: 1px solid #ddd;
+   text-align: left;
+   font-size: 1rem;
+}
+
+.users-table td{
+   padding: 0.85rem 1rem;
+   border: 1px solid #ddd;
+   font-size: 1.2rem;
+}
+
+.users-table tr:hover{
+   background-color: #f9f9f9;
+   transition: 0.2s ease;
+}
+
+.action-cell{
+   text-align: center;
+}
+
+button {
+  border: none;
+  padding: 0.6rem 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.edit1-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #2563eb;
+}
+
+.user-create-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.create-btn:hover {
+  background-color: #059669;
+}
+.create-header{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
